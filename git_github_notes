@@ -1,9 +1,9 @@
 #Git
 --------
 ->Git is a version control.
-->Track all the changes even if you make changes.
+->Track all the changes.
 ->It has a work directory,- is where you make changes on.
-->It also have a staging area/index where changes is
+->It also have a staging area/index where changes is is made on.
   prepared before commiting them it allow review of changes before making it part of the project history.
 ->Local repository is project history story on local computer, it includes the commits, and branches.
   It act as a personal record of the project changes
@@ -12,9 +12,9 @@ by pushing to pulling from the shared resource.
 ->Branches are parallel version of your project.
  They allow fixing different feature and fixes independently, without affecting the main project, until it is ready to match it back.
 ->Pull request is the way to propose changes from one branch to another.
--Merging is integrating changed from one branch into another. It combine the hostories of both branches creating a single unified history.
+-Merging is integrating changed from one branch into another. It combine the histories of both branches creating a single unified history.
 
-configuration the git
+configuring the git
 -----------------------
 
 -configure user name - git config  --global user.name "username"
@@ -44,4 +44,8 @@ Top git command
 - git checkout -b branch-name - create branch 
 git branch - list branches
 - git switch branch-name - facilitate switching from one branch to another.
+
+
+
+
 - 
